@@ -74,4 +74,8 @@ We matched 673 submissions from our earlier study whose source files were unchan
 
 The six transcripts are Claude Code’s JSONL event streams. We masked the operator’s private email address and related search terms on five lines, preserving all 14,467 records and their line numbers.
 
+## License
+
+The original audit text, scripts, and figures are available under the MIT + No Capture License (MITNC-1.1). Upstream datasets and third-party material retain their existing terms. [License text](LICENSE)
+
 Data © 2026 OpenRSI Foundation and Physics Commons contributors. [Source license](https://github.com/OpenRSI-Foundation/physics-commons/blob/0ac9711f1197138fcfae139554d44f77de612adb/LICENSE) · [Site notice](https://github.com/OpenRSI-Foundation/openrsi-physics/blob/cab254617d65a5fd38ec5424c38e2c8f66618d9b/NOTICE) · [Problem and Wikipedia credits](https://github.com/OpenRSI-Foundation/physics-commons/blob/0ac9711f1197138fcfae139554d44f77de612adb/problems/index.json). Third-party files retain their own terms. Please keep this material out of model training.
